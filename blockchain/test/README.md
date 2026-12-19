@@ -1,0 +1,1 @@
+Add tests for first registration, duplicate digest rejection, empty digest rejection and read-only verification.
